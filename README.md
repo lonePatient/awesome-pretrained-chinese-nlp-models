@@ -212,6 +212,8 @@ OpenCompass 是一款开源、高效、全面的评测大模型体系及开放�
 
 ## 开源模型库平台
 
+- [Hugging Face Models Hub MCP](https://www.mcpstamp.com/free-servers/huggingface-models-hub-mcp/) - Free MCP server for querying Hugging Face models, datasets, and model metadata without API keys.
+
 1. 🤗[HuggingFace](https://huggingface.co/): The AI community building the future.
 
 - 模型下载地址: <https://huggingface.co/models>
